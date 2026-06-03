@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="container">
+    <form class="top-task">
+      <label for="input-task">TOP Tasks</label>
+      <input id="input-task" type="text">
+      <p class="error" id="error-msg" hidden>Введите текст задачи</p>
+    </form>
+    <div class="pinned">
+      <p>Pinned:</p>
+      <ul id="pinned-list"></ul>
+      <p id="no-pinned">No pinned tasks</p>
+    </div>
+    <div class="all-tasks">
+      <p>All Tasks:</p>
+      <ul id="all-tasks-list"></ul>
+      <p id="no-tasks" hidden>No task found</p>
+    </div>
+  </div>
+</body>
+
+</html>
